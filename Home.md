@@ -1,6 +1,7 @@
-1. INIZIO
-Creare un box con 7 loop orizzontali e verticali. Estrudere 4 di essi come in figura. 
-2. REALIZZAZIONE OGGETTO
+# MODELLAZIONE DI UNA FORCHETTA
+## 1. INIZIO
+### Creare un box con 7 loop orizzontali e verticali. Estrudere 4 di essi come in figura. 
+## 2. REALIZZAZIONE OGGETTO
 Dal punto precedente procedere eseguendo uno SCALE per ogni fascia di loop, come in figura si dovrà guardare il raster della forchetta al di sotto per seguirne la geometria.
 3. DENTI
 Per poter dare una forma più consona ai denti della forchetta, inserire altri loop da cui poi poter modificare i denti per dare una forma a punta.
